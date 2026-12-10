@@ -11,7 +11,7 @@ def _compact_dumps(obj, **kwargs):
 
 _json.dumps = _compact_dumps
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 from .tools.release_health import (
     get_release_health,
     get_release_adoption,
@@ -25,7 +25,7 @@ from .tools.issues import (
 from .tools.deploys import get_release_deploys
 from .tools.comments import add_issue_comment
 
-mcp = FastMCP(
+mcp = MCPServer(
     "sentry-companion",
     instructions=(
         "Sentry release health MCP. Always use these tools — never curl or manual API calls:\n"

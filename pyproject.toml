@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Companion MCP server for Sentry — release health, adoption metrics, and tools missing from the official Sentry MCP"
 requires-python = ">=3.11"
 dependencies = [
-    "mcp[cli]>=1.0.0",
+    "mcp[cli]>=2.3.0,<3",
 ]
 
 [project.optional-dependencies]
